@@ -1,4 +1,4 @@
-# ccfddl acceptance rates snapshot 2026-10-20
+# ccfddl acceptance rates snapshot 2026-12-15
 # Source: https://ccfddl.com/conference/allacc.yml
 # Data by the ccfddl contributors, MIT License: https://github.com/ccfddl/ccf-deadlines
 - title: AAAI
@@ -5872,6 +5872,15 @@
     rate: 0.2707774798927614
     source: https://ches.iacr.org/2024/PC-report.pdf
   conference_key: SC/ches
+- title: CNS
+  accept_rates:
+  - year: 2024
+    submitted: 119
+    accepted: 35
+    str: 29.4%(35/119 24')
+    rate: 0.29411764705882
+    source: https://www.tacc.tw/en/news/detail?id=33
+  conference_key: SC/cns
 - title: CRYPTO
   accept_rates:
   - year: 2021
@@ -6910,6 +6919,15 @@
     rate: 0.289256198347107
     source: https://link.springer.com/book/10.1007/978-3-032-12287-2
   conference_key: SC/tcc
+- title: TrustCom
+  accept_rates:
+  - year: 2024
+    submitted: 555
+    accepted: 109
+    str: 19.6%(109/555 24')
+    rate: 0.196396396396396
+    source: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10945076
+  conference_key: SC/trustcom
 - title: USENIX Security
   accept_rates:
   - year: 2022
